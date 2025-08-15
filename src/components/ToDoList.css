@@ -1,0 +1,123 @@
+.to-do-list {
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 20px;
+    background: #f9fafb;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.to-do-list h1 {
+    text-align: center;
+    font-size: 1.8rem;
+    color: #333;
+}
+
+.input-container {
+    display: flex;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.input-container input {
+    flex: 1;
+    padding: 8px 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.input-container select {
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+}
+
+.add-button {
+    background-color: #4cafef;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.add-button:hover {
+    background-color: #2196f3;
+}
+
+/* Lista de tareas */
+ol {
+    padding: 0;
+    list-style: none;
+}
+
+li {
+    background: white;
+    border: 1px solid #eee;
+    margin-bottom: 8px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    border-radius: 6px;
+    justify-content: space-between;
+}
+
+li .text {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Botones de prioridad */
+.just-priority {
+    border: none;
+    padding: 3px 8px;
+    font-size: 12px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.just-priority.alta {
+    background-color: #ff6b6b;
+    color: white;
+}
+
+.just-priority.media {
+    background-color: #feca57;
+    color: #333;
+}
+
+.just-priority.baja {
+    background-color: #1dd1a1;
+    color: white;
+}
+
+/* Botón eliminar */
+.delete-button {
+    background-color: transparent;
+    border: none;
+    color: #ff6b6b;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.delete-button:hover {
+    color: red;
+}
+
+.filter-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.filter-container select {
+    padding: 3px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+}
